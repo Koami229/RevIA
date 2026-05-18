@@ -1,0 +1,6 @@
+{
+  "name": "Guardian AI - Enterprise Compliance & Security",
+  "description": "An intelligent prototype for document analysis, multi-agent risk assessment, and PII governance, leveraging Gemini model reasoning and enterprise guardrails.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
